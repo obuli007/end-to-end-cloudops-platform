@@ -171,13 +171,6 @@ local demo sequence; they were not run as part of creating this documentation.
 See [docs/kubernetes-troubleshooting.md](docs/kubernetes-troubleshooting.md)
 for status checks and common image/startup issues.
 
-## Screenshots
-
-No genuine project screenshots were present in the inspected project tree.
-Capture your own screenshots and add them under `docs/screenshots/`; the exact
-filenames and capture guidance are in
-[docs/screenshots/README.md](docs/screenshots/README.md). No placeholder or
-fabricated images are included.
 
 ## Terraform Guide
 
